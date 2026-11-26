@@ -1,0 +1,9 @@
+[submodule "atlas"]
+	path = atlas
+	url = https://github.com/win2droid/atlas.git
+[submodule "benchmark-engine"]
+	path = benchmark-engine
+	url = https://github.com/win2droid/benchmark-engine.git
+[submodule "analysis"]
+	path = analysis
+	url = https://github.com/win2droid/analysis.git
